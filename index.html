@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no" />
+    <meta name="color-scheme" content="light dark" />
+    <!-- Empty inline icon: stops the browser fetching /favicon.ico, which
+         lives outside the space's routes and fails auth. -->
+    <link rel="icon" href="data:," />
+    <title>我的新建文件夹</title>
+    
+  <script>
+/* EdgeOne static deploy: no server actions. Save data lives in localStorage;
+   intercept ./actions so progress sync degrades silently instead of 404. */
+(function(){var f=window.fetch;window.fetch=function(u,o){try{var url=typeof u==="string"?u:(u&&u.url)||"";if(/\/actions(\?|$)/.test(url)){var a="";try{a=JSON.parse((o&&o.body)||"{}").action||""}catch(e){}var d=a==="getProgress"?{data:null}:{ok:true};return Promise.resolve(new Response(JSON.stringify({data:d}),{status:200,headers:{"content-type":"application/json"}}));}}catch(e){}return f.apply(this,arguments);};})();
+</script>
+  <link rel="stylesheet" crossorigin href="./assets/index-rm0y4pe7.css"><script type="module" crossorigin src="./assets/index-rjajpm75.js"></script></head>
+  <body>
+    <div
+      data-generated-space-root=""
+    ></div>
+  </body>
+</html>
